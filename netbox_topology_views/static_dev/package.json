@@ -8,8 +8,8 @@
     "bundle:scripts": "node bundle.js --scripts"
   },
   "dependencies": {
-    "vis-data": "^7.1.9",
-    "vis-network": "^9.1.9",
+    "vis-data": "^8.0.8",
+    "vis-network": "^10.3.19",
     "vis-util": "^5.0.7"
   },
   "devDependencies": {
@@ -19,6 +19,6 @@
     "esbuild-sass-plugin": "^3.3.1",
     "keycharm": "^0.4.0",
     "timsort": "^0.3.0",
-    "uuid": "^8.0.0"
+    "uuid": "^14.0.3"
   }
 }
